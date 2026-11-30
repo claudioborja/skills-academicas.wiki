@@ -22,6 +22,9 @@ Usa $editor-en-jefe para diagnosticar este manuscrito e indicar qué revisiones 
 | Buscar, verificar y citar fuentes | [Gestión de referencias](https://github.com/claudioborja/skills-academicas/wiki/gestor-referencias-academicas) |
 | Conducir una revisión en ingeniería de software | [Kitchenham y Charters](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-kitchenham) |
 | Mapear la evidencia en una revisión de alcance | [Metodología JBI](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) |
+| Sintetizar o mapear evidencia ambiental | [Síntesis de evidencia ambiental con CEE](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-ambiental-cee) |
+| Sintetizar experiencias y barreras | [Síntesis de evidencia cualitativa con Cochrane–Campbell](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-cualitativa-cochrane-campbell) |
+| Sintetizar efectos de intervenciones sociales | [Estándares Campbell](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-campbell) |
 | Sintetizar efectos de intervenciones en salud | [Metodología Cochrane](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-cochrane) |
 | Reportar una revisión sistemática | [PRISMA 2020 y sus extensiones](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-prisma) |
 | Preparar un documento para entregar | [Maquetación académica y preentrega](https://github.com/claudioborja/skills-academicas/wiki/maquetacion-academica-preentrega) |
