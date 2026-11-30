@@ -87,13 +87,19 @@ Usa $gestor-control-editorial-libros para seleccionar el front matter y document
 Usa $verificador-resultados-investigacion para comprobar estos resultados, explicar cada discrepancia y corregir solo lo autorizado con una segunda verificación.
 ```
 
+## Recursos de coordinación
+
+- [Mapa de responsabilidades de las skills](https://github.com/claudioborja/skills-academicas/blob/main/editor-en-jefe/references/mapa-responsabilidades.md)
+- [Estructura de un proyecto de libro](https://github.com/claudioborja/skills-academicas/blob/main/planificador-obra-academica/references/estructura-directorios-libro.md)
+- [Portabilidad y validación de herramientas](https://github.com/claudioborja/skills-academicas/blob/main/editor-en-jefe/references/portabilidad.md)
+
 ## Mantenimiento
 
 Las utilidades del orquestador están en `editor-en-jefe/scripts/`.
 
 - `scripts/ejecutar.py`: valida colisiones comunes y lanza scripts especializados.
 - `scripts/validar_coleccion.py`: comprueba estructura, pruebas, dependencias y sincronización.
-- `scripts/generar_documentacion_skills.py`: regenera el catálogo y las fichas; no modifica los README generales.
+- `scripts/generar_documentacion_skills.py`: genera borradores del catálogo y las fichas para preparar actualizaciones del wiki. Consulta los [pasos para actualizar la documentación](https://github.com/claudioborja/skills-academicas#regenerar-la-documentación).
 - `scripts/instalar_requisitos.py`: comprueba o instala las dependencias fijadas.
 - `scripts/preparar_runtime_portable.py`: prepara intérpretes y wheels opcionales para distribución separada.
 
