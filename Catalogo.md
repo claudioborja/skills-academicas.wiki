@@ -1,6 +1,6 @@
 # Catálogo de skills
 
-Encuentra las 37 skills por área. Cada ficha reúne la guía operativa, los ejemplos y sus recursos. El archivo `SKILL.md` de cada directorio contiene las instrucciones que usa Codex.
+Encuentra las 38 skills por área. Cada ficha reúne la guía operativa, los ejemplos y sus recursos. El archivo `SKILL.md` de cada directorio contiene las instrucciones que usa Codex.
 
 Empieza por [`editor-en-jefe`](https://github.com/claudioborja/skills-academicas/wiki/editor-en-jefe) cuando el encargo abarque varias etapas. Si la necesidad es aislada, entra directamente en la categoría correspondiente.
 
@@ -33,6 +33,7 @@ Empieza por [`editor-en-jefe`](https://github.com/claudioborja/skills-academicas
 | [`redaccion-articulo-cientifico-imryd`](https://github.com/claudioborja/skills-academicas/wiki/redaccion-articulo-cientifico-imryd) | Planifica, redacta y revisa artículos con lógica IMRyD. |
 | [`revision-sistematica-kitchenham`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-kitchenham) | Conduce revisiones sistemáticas de ingeniería de software con Kitchenham. |
 | [`revision-alcance-jbi`](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) | Conduce revisiones de alcance según el manual de JBI. |
+| [`revision-sistematica-cochrane`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-cochrane) | Conduce revisiones sistemáticas de efectos de intervenciones en salud con Cochrane. |
 | [`revision-sistematica-prisma`](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-prisma) | Selecciona y aplica PRISMA y sus extensiones al reporte. |
 
 ## Evidencia, resultados y referencias

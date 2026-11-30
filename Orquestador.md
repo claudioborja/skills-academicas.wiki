@@ -32,7 +32,7 @@ Consulta las fichas para conocer los materiales que necesita cada skill y lo que
 
 ## Flujo de decisión
 
-1. Identifica si el encargo es una tesis, un libro, un artículo o una revisión de evidencia. Para una revisión de alcance con metodología JBI, usa la [skill de conducción JBI](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) y reporta con PRISMA-ScR. Para una revisión Kitchenham, aplica su protocolo. En otras revisiones con PRISMA, declara el método de conducción por separado.
+1. Identifica si el encargo es una tesis, un libro, un artículo o una revisión de evidencia. Para una revisión de alcance con metodología JBI, usa la [skill JBI](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) y reporta con PRISMA-ScR. Para efectos de intervenciones en salud con metodología Cochrane, usa la [skill Cochrane](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-cochrane) y reporta con PRISMA 2020. Para una revisión Kitchenham, aplica su protocolo. Declara el método de conducción por separado cuando uses PRISMA.
 2. Los documentos largos pueden preprocesarse o inventariarse para localizar los pasajes relevantes antes de leerlos en detalle.
 3. Define la estructura y los entregables que corresponden al producto.
 4. Desarrolla cada sección con evidencia trazable. Si el producto es un libro, trabaja por capítulos completos. Revisa el respaldo y el argumento a medida que avanzas, y aplica `$humanizador` a la prosa redactada o reescrita que ya tenga sustento. [Guía del humanizador](https://github.com/claudioborja/skills-academicas/wiki/humanizador).
