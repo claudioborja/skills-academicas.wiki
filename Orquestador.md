@@ -32,16 +32,17 @@ Consulta las fichas para conocer los materiales que necesita cada skill y lo que
 
 ## Flujo de decisión
 
-1. Identifica si el encargo es una tesis, un libro, un artículo o una revisión de evidencia. Para una revisión de alcance con metodología JBI, usa la [skill JBI](https://github.com/claudioborja/skills-academicas/wiki/revision-alcance-jbi) y reporta con PRISMA-ScR. Para efectos de intervenciones en salud con metodología Cochrane, usa la [skill Cochrane](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-cochrane) y reporta con PRISMA 2020. Para efectos de intervenciones sociales con metodología Campbell, usa la [skill Campbell](https://github.com/claudioborja/skills-academicas/wiki/revision-sistematica-campbell) y coordina el reporte con la guía PRISMA aplicable. Para una revisión Kitchenham, aplica su protocolo. Declara el método de conducción por separado cuando uses PRISMA.
-   - Para otras modalidades del manual JBI, usa la [entrada común](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-jbi) y sigue el capítulo de la pregunta.
-   - Para una revisión o mapa ambiental regido por CEE, usa la [skill CEE](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-ambiental-cee) y reporta con ROSES.
-   - Para una síntesis cualitativa regida por el manual Cochrane–Campbell, usa la [skill de síntesis cualitativa](https://github.com/claudioborja/skills-academicas/wiki/sintesis-evidencia-cualitativa-cochrane-campbell) y aplica la guía del método elegido.
+1. Identifica si el encargo es una tesis, un libro, un artículo o una revisión de evidencia. Para una revisión, usa el [flujo unificado del Editor en jefe](https://github.com/claudioborja/skills-academicas/blob/main/editor-en-jefe/references/flujo-revisiones-evidencia.md). Parte de la pregunta y conserva el método del protocolo si ya está definido.
 2. Los documentos largos pueden preprocesarse o inventariarse para localizar los pasajes relevantes antes de leerlos en detalle.
 3. Define la estructura y los entregables que corresponden al producto.
 4. Desarrolla cada sección con evidencia trazable. Si el producto es un libro, trabaja por capítulos completos. Revisa el respaldo y el argumento a medida que avanzas, y aplica `$humanizador` a la prosa redactada o reescrita que ya tenga sustento. [Guía del humanizador](https://github.com/claudioborja/skills-academicas/wiki/humanizador).
 5. Comprueba resultados, registra o resuelve los hallazgos y revisa la discusión y las conclusiones si cambian los datos. Al leer el manuscrito en conjunto, comprueba continuidad, terminología, referencias, ecuaciones y recursos visuales. Aplica la política de contribuciones y autoría antes del cierre. [Verificación de resultados](https://github.com/claudioborja/skills-academicas/blob/main/verificador-resultados-investigacion/SKILL.md).
 6. Documenta la admisibilidad, el front matter, la preparación BKCI o la autorización prepublicación cuando el libro lo requiera. Si necesita diseño profesional, utiliza `disenador-maquetador-word` y comprueba los requisitos de entrega con `maquetacion-academica-preentrega`. Valida el OOXML y revisa el documento en Microsoft Word u otro motor autorizado expresamente. El flujo prescinde de LibreOffice. Entrega los controles y pendientes por separado. Si persisten bloqueos, identifica el manuscrito como borrador. [Control editorial de libros](https://github.com/claudioborja/skills-academicas/wiki/gestor-control-editorial-libros).
 7. Responde las observaciones con una ronda trazable y vuelve únicamente a las fases afectadas.
+
+## Revisiones de evidencia
+
+Invoca `$editor-en-jefe` con la pregunta y, si existe, el protocolo. El Editor en jefe identifica la ruta metodológica y la guía de reporte, y conserva un registro con las búsquedas, las decisiones justificadas y el respaldo de cada etapa. Puedes usar la misma ficha para continuar una revisión en curso. [Flujo y registro compartido](https://github.com/claudioborja/skills-academicas/blob/main/editor-en-jefe/references/flujo-revisiones-evidencia.md)
 
 ## Reglas operativas
 

@@ -30,6 +30,10 @@ El lanzador revisa posibles colisiones entre entradas y salidas, así como la ex
 - Los inventarios, coincidencias léxicas y métricas son señales para revisión. No certifican coherencia científica, respaldo de una cita, autoría humana ni calidad editorial.
 - La instrucción del usuario delimita la intervención: un diagnóstico no autoriza reescritura; una corrección de formato no autoriza cambiar fuentes o método.
 
+### Revisiones de evidencia
+
+Usa `$editor-en-jefe` con la pregunta, la etapa y el protocolo cuando exista. El Editor en jefe identifica la skill metodológica, documenta la guía de reporte y reutiliza la bitácora y las decisiones del proyecto. [Flujo y registro compartido](https://github.com/claudioborja/skills-academicas/blob/main/editor-en-jefe/references/flujo-revisiones-evidencia.md)
+
 ### Ruta de trabajo
 
 Para preparar un libro completo, sigue [producción editorial integrada](https://github.com/claudioborja/skills-academicas/blob/main/editor-en-jefe/references/produccion-editorial-eficiente.md): aplica controles durante la redacción, reutiliza la evidencia y realiza una revisión global al cierre. Solo afirma que hubo ahorro si se midieron los tokens totales y la calidad se mantuvo. Simplificar carpetas o reducir llamadas no basta para demostrarlo.
@@ -40,7 +44,7 @@ Cuando se reciba un contexto maestro, ficha editorial o documento de tipo de obr
 
 Leer todas sus secciones y mantener una matriz de requisitos con origen, ámbito, destino y evidencia. Incluir propósito, identidad, alcance, objetivos, lector, enfoque, convenciones, recursos, proceso y resultado esperado. Transmitir también la jerarquía y presentación acordadas a redacción y preentrega; el checklist final no sustituye la comprobación del contexto completo.
 
-1. **Situar el producto.** Tesis que seguirá siendo tesis: constructor de tesis. Cambio de tesis a libro: convertidor. Artículo: IMRyD. Revisión Kitchenham: su skill metodológica. Revisión que debe reportarse con PRISMA: skill PRISMA y método de conducción declarado por separado.
+1. **Situar el producto.** Tesis que seguirá siendo tesis: constructor de tesis. Cambio de tesis a libro: convertidor. Artículo: IMRyD. Revisión de evidencia: flujo unificado y skill metodológica según el producto y el protocolo.
 2. **Preparar insumos si hace falta.** Para archivos largos, usar preprocesamiento y mapas de secciones. Si se necesita un inventario mecánico, activar auditor documental. Leer los pasajes necesarios para juzgar el contenido.
 3. **Planificar.** Elegir con el planificador una estructura proporcional; crear carpetas cuando hagan falta. La estructura completa y su inicializador son opcionales. Respetar las carpetas de proyectos existentes y protocolos.
 4. **Investigar y redactar.** Resolver problema, objetivos, evidencia y método antes de pulir estilo. Seleccionar las skills de fuentes, marco teórico y redacción pertinentes.
