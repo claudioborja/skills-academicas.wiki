@@ -1,0 +1,1 @@
+[Inicio del wiki](https://github.com/claudioborja/skills-academicas/wiki) · [Repositorio](https://github.com/claudioborja/skills-academicas) · [Reportar un problema](https://github.com/claudioborja/skills-academicas/issues)
